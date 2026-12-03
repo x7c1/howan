@@ -2,5 +2,5 @@
 # CI; rustup installs it on first use. Dependabot raises the version in a pull
 # request, so a new Rust release is checked by CI before it reaches `main`.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
